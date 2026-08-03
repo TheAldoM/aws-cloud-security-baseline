@@ -427,3 +427,32 @@ FodyWeavers.xsd
 *.msix
 *.msm
 *.msp
+
+# Local configuration files and secrets
+*.tfvars
+*.tfvars.json
+*.passwd
+
+# Terraform state files (Contain sensitive data!)
+*.tfstate
+*.tfstate.*
+
+# Local state lock files
+.terraform.tfstate.lock.info
+
+# Working directory (.terraform contains downloaded plugins and modules)
+.terraform/
+
+# Log files
+*.log
+crash.log
+
+# Local CLI configuration files
+.terraformrc
+terraform.rc
+
+# Local Terraform Plan files
+*.tfplan
+
+# Local Terraform Lock HCL files
+*.lock.hcl
